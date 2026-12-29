@@ -36,7 +36,7 @@ def sanitize_name(value):
         return "Operator"
     cleaned = value.strip().replace("\n", " ")
     cleaned = " ".join(cleaned.split())
-    return cleaned[:8] or "Operator"
+    return cleaned[:10] or "Operator"
 
 
 def get_board():
